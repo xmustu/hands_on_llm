@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 数据文件 (防止上传大数据集)
+data/
+*.txt
+*.bin
+*.csv
+
+# 模型权重文件
+model/
+*.pth
+
+# WandB 日志
+wandb/
+
+# VS Code 配置 (可选)
+.vscode/
+
+# 虚拟环境
+venv/
+env/
